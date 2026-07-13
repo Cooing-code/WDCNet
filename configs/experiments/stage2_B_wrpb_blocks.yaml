@@ -1,0 +1,31 @@
+experiment:
+  name: stage2_B_wrpb_blocks
+  seed: 3407
+
+dataset: configs/datasets/ultrasound.yaml
+
+model:
+  config_path: configs/model/wdc_net.yaml
+  overrides:
+    use_multi_stream: true
+    streams: [low, raw, high]
+    num_classes: 2
+    head_in_stage: stage4
+
+encoder:
+  config_path: configs/model/encoder_resnet.yaml
+  overrides:
+    block: wdc_net
+    in_channels: 1
+    blocks: [2, 2, 2, 2]
+    wrpb:
+      use_se: true
+      se_reduction: 16
+      droppath_p: 0.05
+
+fusion:
+  type: pyramid
+  config_path: configs/model/fusion_pyramid.yaml
+
+train: configs/train/supervised.yaml
+weak_augment: true

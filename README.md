@@ -1,6 +1,4 @@
-# ROSELIA: Robust Optimization for Small-sample Extraction via Low-high Integrated Attention in Wavelet-Decoupled Fetal Ultrasound Quality Assessment
-
-*(Code repository for the Wavelet-Decoupled Convolutional Network, WDCNet)*
+# WDCNet — Wavelet-Decoupled Convolutional Network
 
 > 🇨🇳 [中文版说明](#中文版说明) | 🇬🇧 [English](#english)
 
@@ -17,7 +15,7 @@
 A **lightweight, frequency-decoupled** architecture for fetal ultrasound **Nuchal Translucency (NT) plane quality assessment**.  
 WDCNet explicitly encodes Haar DWT frequency decomposition into a **triple-stream encoder** design, achieving **89.10% accuracy** with only **6.06 M parameters** and **0.43 GFLOPs** — matching DenseNet-169 (103.84 M) and EfficientNet-B0 (35.21 M) at a fraction of the cost.
 
-> **Paper**: "ROSELIA: Robust Optimization for Small-sample Extraction via Low-high Integrated Attention in Wavelet-Decoupled Fetal Ultrasound Quality Assessment"  
+> **Paper**: "Multi-domain Wavelet-Decoupled Convolutional Network for Fetal Ultrasound Nuchal Translucency Quality Assessment"  
 > Accepted by **Knowledge-Based Systems** (KNOSYS-D-26-09642)
 
 ---
@@ -190,8 +188,8 @@ WDCNet/
 If you find this work useful, please cite:
 
 ```bibtex
-@article{zhao2026roselia,
-  title   = {ROSELIA: Robust Optimization for Small-sample Extraction via Low-high Integrated Attention in Wavelet-Decoupled Fetal Ultrasound Quality Assessment},
+@article{zhao2026wdcnet,
+  title   = {Multi-domain Wavelet-Decoupled Convolutional Network for Fetal Ultrasound Nuchal Translucency Quality Assessment},
   author  = {Zhao, Lili and Luo, Bowen and Xu, Jian and Xu, Yuanyuan},
   journal = {Knowledge-Based Systems},
   year    = {2026},
@@ -219,7 +217,7 @@ Released under the MIT License. See [LICENSE](LICENSE) for details.
 WDCNet 是一个面向**胎儿超声颈项透明层（NT）平面图像质量评估**的轻量级频率解耦卷积网络。  
 该网络将 Haar 离散小波变换（DWT）显式嵌入**三流编码器**架构，仅以 **6.06 M 参数** 和 **0.43 GFLOPs** 的计算代价达到 **89.10% 准确率**，与参数量高出 17 倍的 DenseNet-169 和 5.8 倍的 EfficientNet-B0 持平。
 
-> **论文**：《ROSELIA: 面向小波解耦胎儿超声质量评估的低高频聚合注意力小样本鲁棒优化》  
+> **论文**：《面向胎儿超声颈项透明层质量评估的多域小波解耦卷积网络》  
 > 已被 **Knowledge-Based Systems**（KNOSYS-D-26-09642）录用
 
 ---
@@ -392,8 +390,8 @@ WDCNet/
 如本工作对您有帮助，请引用：
 
 ```bibtex
-@article{zhao2026roselia,
-  title   = {ROSELIA: Robust Optimization for Small-sample Extraction via Low-high Integrated Attention in Wavelet-Decoupled Fetal Ultrasound Quality Assessment},
+@article{zhao2026wdcnet,
+  title   = {Multi-domain Wavelet-Decoupled Convolutional Network for Fetal Ultrasound Nuchal Translucency Quality Assessment},
   author  = {Zhao, Lili and Luo, Bowen and Xu, Jian and Xu, Yuanyuan},
   journal = {Knowledge-Based Systems},
   year    = {2026},

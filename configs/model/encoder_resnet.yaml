@@ -1,0 +1,9 @@
+name: resnet18
+block: resnet18
+in_channels: 1
+blocks: [2, 2, 2, 2]
+use_differential_downsampling: false
+wrpb:
+  use_se: true
+  se_reduction: 16
+  droppath_p: 0.05

@@ -1,0 +1,9 @@
+name: wdc_net
+use_multi_stream: true
+streams: [low, raw, high]
+shared_encoder: false
+in_channels: 1
+num_classes: 2
+head_in_stage: stage4
+head_from_raw_only: false
+head_dropout: 0.4

@@ -1,0 +1,7 @@
+out_channels:
+  stage1: 64
+  stage2: 128
+  stage3: 256
+  stage4: 512
+num_heads: 4
+attention_stages: [stage3, stage4]

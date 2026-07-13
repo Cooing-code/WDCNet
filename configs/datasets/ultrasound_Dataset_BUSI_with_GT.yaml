@@ -1,0 +1,13 @@
+dataset:
+  name: ultrasound_qc
+  image_root: data/Dataset_BUSI_with_GT
+  k_fold: true
+  current_fold: 0
+  class_to_idx:
+    normal: 0
+    abnormal: 1
+  input_size: [1, 224, 224]
+  extensions: [".png", ".jpg", ".jpeg", ".bmp", ".tif", ".tiff"]
+  cache_index: true
+  preload: false
+  grayscale: true

@@ -1,0 +1,21 @@
+optimizer:
+  name: adam
+  lr: 5.0e-5
+  weight_decay: 0.0
+
+training:
+  epochs: 200
+  device: cuda
+  label_smoothing: 0.0
+  show_progress: true
+  early_stopping:
+    enabled: false
+    monitor: val_acc
+    mode: max
+    patience: 40
+
+dataloader:
+  batch_size: 4
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: false

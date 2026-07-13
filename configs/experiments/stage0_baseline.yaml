@@ -1,0 +1,26 @@
+experiment:
+  name: stage0_baseline
+  seed: 3407
+
+dataset: configs/datasets/ultrasound.yaml
+
+model:
+  config_path: configs/model/wdc_net.yaml
+  overrides:
+    use_multi_stream: false
+    streams: [raw]
+    num_classes: 2
+    head_in_stage: stage4
+
+encoder:
+  config_path: configs/model/encoder_resnet.yaml
+  overrides:
+    name: resnet18
+    block: resnet18
+    in_channels: 1
+
+fusion:
+  type: none
+
+train: configs/train/supervised.yaml
+weak_augment: true

@@ -1,0 +1,1 @@
+"""Fusion modules registry (pyramid fusion, cross-attention)."""

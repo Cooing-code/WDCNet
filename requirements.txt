@@ -1,0 +1,12 @@
+torch
+torchvision
+omegaconf
+pyyaml
+numpy
+Pillow
+scikit-learn
+pywavelets
+pytorch_wavelets
+tqdm
+matplotlib
+seaborn

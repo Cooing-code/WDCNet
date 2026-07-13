@@ -1,0 +1,20 @@
+dataset: configs/datasets/ultrasound.yaml
+model: configs/model/wdc_net.yaml
+train: configs/train/supervised.yaml
+
+transforms:
+  wavelet:
+    name: haar
+    standardize_low_high: true
+  normalize:
+    raw_to_minus1_1: true
+
+logging:
+  best_metric: val_acc
+  maximize: true
+
+early_stopping:
+  enabled: false
+  monitor: val_acc
+  mode: max
+  patience: 40

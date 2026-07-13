@@ -1,0 +1,1 @@
+"""Losses registry: supervised losses and WD-SELC consistency."""

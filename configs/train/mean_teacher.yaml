@@ -1,0 +1,7 @@
+ema_momentum_min: 0.99
+ema_momentum_max: 0.999
+consistency_warmup_pct: 0.15
+consistency_max_weight: 0.7
+confidence_threshold: 0.0
+teacher_augment: weak
+student_augment: strong
